@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  color: #333;
+  text-decoration: none;
+}
+
+/* 전체 영역 */
+.wrap {
+  width: 1200px;
+  margin: auto;
+}
+
+/* 헤더 */
+.header {
+  display: flex;
+  height: 100px;
+  justify-content: space-between;
+  padding-right: 20px;
+  background-color: rgb(233, 245, 255);
+}
+
+/* 로고 */
+.logo {
+  width: 200px;
+  background-color: rgb(170, 210, 255);
+}
+
+/* 메뉴 */
+.nav {
+  width: 500px;
+  padding-top: 50px;
+}
+.gnb {
+  display: flex;
+}
+.gnb > li {
+  position: relative;
+  width: calc(100% / 4);
+  text-align: center;
+}
+.gnb > li > a {
+  display: block;
+  padding: 10px 0;
+  background-color: rgb(170, 210, 255);
+}
+
+/* 서브메뉴 */
+.depth2 {
+  display: none;
+  position: absolute;
+  top: 43px;
+  left: 0;
+  width: 100%;
+  background-color: rgb(192, 224, 255);
+}
+.depth2 > li > a {
+  display: block;
+  width: 100%;
+  padding: 10px 0;
+}
+
+/* 호버 했을 때 색상 변경 */
+.gnb > li:hover > a {
+  background-color: rgb(87, 30, 210);
+  color: #fff;
+}
+.depth2 > li:hover > a {
+  background-color: rgb(99, 159, 255);
+  color: #fff;
+}
+/* 호버했을때 서브 메뉴 나오기 */
+.gnb:hover .depth2 {
+  display: block;
+}

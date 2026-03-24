@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  color: #333;
+  text-decoration: none;
+}
+
+/* 전체 영역 */
+.wrap {
+  width: 1200px;
+}
+/* 헤더 */
+header {
+  display: flex;
+  justify-content: space-between;
+  height: 100px;
+  background-color: rgb(255, 249, 222);
+}
+/* 로고 */
+header h1 {
+  width: 200px;
+  line-height: 3;
+  text-align: center;
+  background-color: antiquewhite;
+}
+/* 메뉴 영역 */
+.menu {
+  display: flex;
+  align-items: center;
+  margin-right: 30px;
+  width: 500px;
+}
+/* 메인 메뉴 */
+.main-menu {
+  display: flex;
+  width: 100%;
+  background-color: antiquewhite;
+}
+.main-menu > li {
+  position: relative;
+  width: calc(100% / 4);
+  text-align: center;
+}
+.main-menu > li > a {
+  display: block;
+  padding: 15px 0;
+}
+/* 서브메뉴 */
+.sub-menu {
+  display: none;
+  position: absolute;
+  top: 52.5px;
+  left: 0;
+  width: 100%;
+  background-color: rgb(255, 250, 230);
+}
+.sub-menu > li > a {
+  display: block;
+  padding: 15px 0;
+}
+.sub-menu > li:last-of-type {
+  margin-bottom: 20px;
+}
+
+/* 호버 */
+/* 메인메뉴 호버시 서브메뉴 보이게 */
+/* .main-menu:hover .sub-menu {
+  display: block;
+} */
+/* 메인메뉴 li 호버시 해당 서브메뉴만 보이게 */
+.main-menu > li:hover .sub-menu {
+  display: block;
+}
+/* 메인메뉴 li 호버시 색상 변경 */
+.main-menu > li:hover {
+  background-color: rgb(255, 217, 164);
+}
+/* 서브메뉴 li 호버시 색상 변경 */
+.sub-menu > li:hover {
+  background-color: blanchedalmond;
+}
+
+/* 이미지 슬라이드 */
+.img-slide {
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(233, 228, 218);
+}
+
+/* 메인 */
+main {
+  height: 200px;
+  background-color: rgb(253, 255, 240);
+}
+main > ul {
+  display: flex;
+  text-align: center;
+}
+main > ul > li {
+  width: calc(100% / 3);
+}
+
+footer {
+  display: flex;
+  text-align: center;
+  height: 100px;
+}
+/* 로고 */
+.footer-logo {
+  width: 200px;
+  background-color: bisque;
+}
+.copyright {
+  width: 800px;
+  background-color: rgb(255, 242, 221);
+}
+.sns {
+  width: 200px;
+  background-color: bisque;
+}
